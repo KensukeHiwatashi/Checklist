@@ -1,0 +1,418 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.1px YuMincho; color: #0c0c0c; -webkit-text-stroke: #0c0c0c; background-color: #ffffff}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.1px YuMincho; color: #0c0c0c; -webkit-text-stroke: #0c0c0c; background-color: #ffffff; min-height: 17.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1"><b>&lt;!DOCTYPE html&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;html lang="ja"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;head&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;title&gt;組織の思考力のチェックテスト&lt;/title&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;style&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>:root {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--primary-blue: #1e40af;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--light-blue: #eff6ff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--accent-blue: #2563eb;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--primary-red: #dc2626;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--light-red: #fef2f2;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--text-main: #1f2937;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--text-sub: #4b5563;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>--border-color: #d1d5db;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>* {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>box-sizing: border-box;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>body {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: #f3f4f6;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--text-main);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>line-height: 1.6;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 20px 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.container {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>max-width: 760px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin: 0 auto;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 12px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>overflow: hidden;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-top: 6px solid var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>header {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, var(--primary-blue) 0%, #1d4ed8 100%);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 32px 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>text-align: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>header h1 {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.6rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-bottom: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>letter-spacing: 0.04em;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>header p {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>opacity: 0.95;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.progress-bar-wrap {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: #e5e7eb;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>height: 6px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>width: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>position: sticky;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>top: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>z-index: 10;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.progress-bar {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>height: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>width: 0%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transition: width 0.3s ease;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.form-body {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.question-card {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: 1px solid var(--border-color);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-bottom: 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transition: border-color 0.2s, box-shadow 0.2s;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.question-card.unanswered {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: 2px solid var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--light-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.question-title {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.05rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-bottom: 14px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>align-items: flex-start;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>gap: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.q-badge {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 0.85rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 2px 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 4px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>flex-shrink: 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-top: 2px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.options-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: grid;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>grid-template-columns: repeat(2, 1fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>gap: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>@media (min-width: 600px) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>.options-grid {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>grid-template-columns: repeat(4, 1fr);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.option-label {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: flex;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>align-items: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>justify-content: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>text-align: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 10px 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: 1.5px solid var(--border-color);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 6px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 0.9rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: 500;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transition: all 0.15s ease;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>user-select: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.option-label:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-color: var(--accent-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--light-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.option-label input[type="radio"] {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.option-label.selected {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-color: var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.option-label.selected-red {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-color: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.error-msg {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>text-align: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-bottom: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.submit-btn {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: block;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>width: 100%;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>max-width: 360px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin: 28px auto 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 16px 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.1rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 8px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>box-shadow: 0 4px 10px rgba(220, 38, 38, 0.3);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transition: background-color 0.2s, transform 0.1s;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.submit-btn:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: #b91c1c;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.submit-btn:active {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transform: scale(0.99);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>/* 診断結果エリア */</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>#result-section {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>display: none;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 32px 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--light-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-top: 4px solid var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>text-align: center;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.score-box {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: 2px solid var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 10px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin: 0 auto 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>max-width: 600px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.score-label {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 0.95rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--text-sub);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.score-value {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 2.8rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin: 8px 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.score-value span {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.1rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--text-main);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.diagnosis-status {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.25rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-bottom: 14px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding-bottom: 14px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-bottom: 1px dashed var(--border-color);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.diagnosis-action {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: var(--light-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-left: 5px solid var(--primary-red);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 16px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>text-align: left;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: #991b1b;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 4px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-size: 1.05rem;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.reset-btn {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>margin-top: 20px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>padding: 10px 24px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: #ffffff;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>color: var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border: 1.5px solid var(--primary-blue);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>border-radius: 6px;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>font-weight: bold;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>cursor: pointer;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>transition: background-color 0.2s;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>.reset-btn:hover {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>background-color: #dbeafe;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;/style&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/head&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;body&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;div class="container"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;header&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;h1&gt;組織の思考力のチェックテスト&lt;/h1&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;p&gt;以下の質問に「Yes」「No」「どちらともいえない」「わからない」でお答えください。&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;/header&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;div class="progress-bar-wrap"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;div class="progress-bar" id="progress-bar"&gt;&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;div class="form-body" id="quiz-form"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;div id="questions-container"&gt;&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;p class="error-msg" id="error-msg"&gt;※未回答の質問があります。赤枠の質問にお答えください。&lt;/p&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;button type="button" class="submit-btn" onclick="calculateScore()"&gt;診断結果を見る&lt;/button&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;div id="result-section"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;div class="score-box"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;div class="score-label"&gt;あなたの組織の診断スコア&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;div class="score-value" id="total-score"&gt;0 &lt;span&gt;点 / 13点満点&lt;/span&gt;&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;div class="diagnosis-status" id="diagnosis-status"&gt;&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;div class="diagnosis-action" id="diagnosis-action"&gt;&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>&lt;button type="button" class="reset-btn" onclick="resetQuiz()"&gt;最初からやり直す&lt;/button&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b>&lt;/div&gt;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b>&lt;script&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>const questions = [</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"会社の経営理念やMVVが浸透していない、形骸化している。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"経営の中期・長期計画が実態と乖離している。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"プロジェクトを立ち上げても十分な目標の成果がでずに終わってしまうことが多い。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"新規事業のオリジナルなアイディアが出ない。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"新規事業のプロジェクトから売り上げのあがる事業が立ち上がらない。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"SDGs、パーパス経営、人的資本経営などのトレンドを十分消化しないまま会社に導入している。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"組織内、チーム内のコミュニケーションに不調和があり、チームビルディングができていない。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"社員にプロフェッショナリティが育っていかない。（ex 人事部を5年やっても人事のプロになってないなど）",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"ミーティングで1つのことを決定するのに時間がかかる、議論が拡散してしまう。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"求める人材と採用する人材の間にギャップがある、必要な人材が離職してしまう。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"社員が能動的に仕事の内容を学ぼうとしない、自学自習の文化がない。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"エンゲージメントが低い、あるいはエンゲージメント向上の施策をしても成果が出ない。",</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>"ビジネス上の課題が発生した時に、組織の仕組みでなく労働時間や人力を増やして解決している。"</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>];</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>const choices = [</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>{ label: "Yes", score: 1, isYes: true },</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>{ label: "No", score: 0, isYes: false },</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>{ label: "どちらともいえない", score: 0.5, isYes: false },</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>{ label: "わからない", score: 0.5, isYes: false }</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>];</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>const container = document.getElementById("questions-container");</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>// 質問の生成</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>questions.forEach((qText, index) =&gt; {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const qNum = index + 1;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const card = document.createElement("div");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>card.className = "question-card";</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>card.id = `card-q${qNum}`;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>let optionsHTML = `&lt;div class="options-grid"&gt;`;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>choices.forEach((c, cIdx) =&gt; {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>optionsHTML += `</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;label class="option-label" id="label-q${qNum}-${cIdx}"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">          </span>&lt;input type="radio" name="q${qNum}" value="${c.score}" onchange="handleSelect(${qNum}, ${cIdx}, ${c.isYes})"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">          </span>${c.label}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;/label&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>`;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>});</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>optionsHTML += `&lt;/div&gt;`;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>card.innerHTML = `</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;div class="question-title"&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;span class="q-badge"&gt;Q${qNum}&lt;/span&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>&lt;span&gt;${qText}&lt;/span&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>&lt;/div&gt;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>${optionsHTML}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>`;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>container.appendChild(card);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>});</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>function handleSelect(qNum, selectedIdx, isYes) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const card = document.getElementById(`card-q${qNum}`);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>card.classList.remove("unanswered");</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>choices.forEach((_, idx) =&gt; {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>const lbl = document.getElementById(`label-q${qNum}-${idx}`);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>lbl.classList.remove("selected", "selected-red");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>});</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const activeLabel = document.getElementById(`label-q${qNum}-${selectedIdx}`);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>if (isYes) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>activeLabel.classList.add("selected-red");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>} else {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>activeLabel.classList.add("selected");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>updateProgress();</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>function updateProgress() {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>let answered = 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>for (let i = 1; i &lt;= questions.length; i++) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>if (document.querySelector(`input[name="q${i}"]:checked`)) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>answered++;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const percent = (answered / questions.length) * 100;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>document.getElementById("progress-bar").style.width = `${percent}%`;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">  </span>function calculateScore() {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>let total = 0;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>let firstUnanswered = null;</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>for (let i = 1; i &lt;= questions.length; i++) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>const selected = document.querySelector(`input[name="q${i}"]:checked`);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>const card = document.getElementById(`card-q${i}`);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>if (!selected) {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>card.classList.add("unanswered");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>if (!firstUnanswered) firstUnanswered = card;</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>} else {</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>card.classList.remove("unanswered");</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">        </span>total += parseFloat(selected.value);</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">      </span>}</b></span></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>}</b></span></p>
+<p class="p2"><span class="s1"><b></b></span><br></p>
+<p class="p1"><span class="s1"><b><span class="Apple-converted-space">    </span>const errorMsg = document.getElementById("error-msg");</b></span></p>
+</body>
+</html>
